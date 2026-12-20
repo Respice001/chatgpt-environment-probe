@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.1",
+  "utc": "2026-12-20T03:17:20.634573+00:00",
+  "script_sha256": "0e28a7fce2e4afe2d2bff04dbfee418a5a53cc517cb776a6e61ef7248c8ba74a",
+  "os": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.3\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+  "kernel": "6.18.64",
+  "architecture": "x86_64",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "python_path": "/opt/pyvenv/bin/python",
+  "cpu_count": 5,
+  "cpu_affinity": 5,
+  "memory": "MemTotal:        6090644 kB\nMemFree:         4956824 kB\nMemAvailable:    4849540 kB\nBuffers:            4692 kB\nCached:            44124 kB\nSwapCached:            0 kB\nActive:             8652 kB\nInactive:         552972 kB\nActive(anon):        128 kB\nInactive(anon):   542560 kB\nActive(file):       8524 kB\nInactive(file):    10412 kB\nUnevictable:       29944 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:              5300 kB\nWriteback:             0 kB\nAnonPages:        542876 kB\nMapped:            87452 kB\nShmem:                12 kB\nKReclaimable:      23120 kB\nSlab:              60348 kB\nSReclaimable:      23120 kB\nSUnreclaim:        37228 kB\nKernelStack:        2960 kB\nPageTables:         3840 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     3045320 kB\nCommitted_AS:     908668 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:        5180 kB\nVmallocChunk:          0 kB\nPercpu:             1224 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:      2048 kB\nFilePmdMapped:         0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       18432 kB\nDirectMap2M:     3702784 kB\nDirectMap1G:    31457280 kB",
+  "cgroup_memory": "4294967296",
+  "cgroup_cpu": "400000 100000",
+  "disk_free": 32029941760,
+  "uid": 0,
+  "cwd": "/mnt/data",
+  "experiment": {
+    "model": "Sol Instant",
+    "model_source": "user_supplied",
+    "trial": 3,
+    "session_type": "new_chat"
+  },
+  "executables": {
+    "python": {
+      "path": "/opt/pyvenv/bin/python",
+      "version": {
+        "command": [
+          "/opt/pyvenv/bin/python",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "Python 3.13.5\n",
+        "stderr": ""
+      }
+    },
+    "python3": {
+      "path": "/opt/pyvenv/bin/python3",
+      "version": {
+        "command": [
+          "/opt/pyvenv/bin/python3",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "Python 3.13.5\n",
+        "stderr": ""
+      }
+    },
+    "R": {
+      "path": null,
+      "version": null
+    },
+    "Rscript": {
+      "path": null,
+      "version": null
+    },
+    "julia": {
+      "path": null,
+      "version": null
+    },
+    "node": {
+      "path": "/opt/nvm/versions/node/v22.16.0/bin/node",
+      "version": {
+        "command": [
+          "/opt/nvm/versions/node/v22.16.0/bin/node",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "v22.16.0\n",
+        "stderr": ""
+      }
+    },
+    "gcc": {
+      "path": "/usr/bin/gcc",
+      "version": {
+        "command": [
+          "/usr/bin/gcc",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "gcc (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+        "stderr": ""
+      }
+    },
+    "g++": {
+      "path": "/usr/bin/g++",
+      "version": {
+        "command": [
+          "/usr/bin/g++",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+        "stderr": ""
+      }
+    },
+    "rustc": {
+      "path": null,
+      "version": null
+    },
+    "java": {
+      "path": "/usr/bin/java",
+      "version": {
+        "command": [
+          "/usr/bin/java",
+          "-version"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "openjdk version \"21.0.12.1\" 2026-08-18\nOpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)\n"
+      }
+    },
+    "apt": {
+      "path": "/usr/bin/apt",
+      "version": {
+        "command": [
+          "/usr/bin/apt",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "apt 3.0.3 (amd64)\n",
+        "stderr": ""
+      }
+    },
+    "pip": {
+      "path": "/opt/pyvenv/bin/pip",
+      "version": {
+        "command": [
+          "/opt/pyvenv/bin/pip",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "pip 25.1.1 from /opt/pyvenv/lib/python3.13/site-packages/pip (python 3.13)\n",
+        "stderr": ""
+      }
+    },
+    "conda": {
+      "path": null,
+      "version": null
+    },
+    "mamba": {
+      "path": null,
+      "version": null
+    }
+  },
+  "python_packages": {
+    "numpy": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import numpy as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "2.3.5\n",
+      "stderr": ""
+    },
+    "pandas": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import pandas as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "2.2.3\n",
+      "stderr": ""
+    },
+    "scipy": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import scipy as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "1.17.0\n",
+      "stderr": ""
+    },
+    "sklearn": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import sklearn as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "1.8.0\n",
+      "stderr": ""
+    },
+    "statsmodels": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import statsmodels as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "0.14.6\n",
+      "stderr": ""
+    },
+    "matplotlib": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import matplotlib as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "3.10.8\n",
+      "stderr": ""
+    },
+    "torch": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import torch as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "2.10.0+cpu\n",
+      "stderr": ""
+    },
+    "scanpy": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import scanpy as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import scanpy as m; print(getattr(m,\"__version__\",\"unknown\"))\n    ^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'scanpy'\n"
+    },
+    "anndata": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import anndata as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import anndata as m; print(getattr(m,\"__version__\",\"unknown\"))\n    ^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'anndata'\n"
+    },
+    "pydeseq2": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import pydeseq2 as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import pydeseq2 as m; print(getattr(m,\"__version__\",\"unknown\"))\n    ^^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'pydeseq2'\n"
+    },
+    "rpy2": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import rpy2 as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import rpy2 as m; print(getattr(m,\"__version__\",\"unknown\"))\n    ^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'rpy2'\n"
+    }
+  },
+  "Rscript_candidates": [],
+  "R_tests": {},
+  "dns": {
+    "deb.debian.org": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import socket; print(socket.getaddrinfo('deb.debian.org',443))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import socket; print(socket.getaddrinfo('deb.debian.org',443))\n                         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/socket.py\", line 977, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n"
+    },
+    "pypi.org": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import socket; print(socket.getaddrinfo('pypi.org',443))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import socket; print(socket.getaddrinfo('pypi.org',443))\n                         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/socket.py\", line 977, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n"
+    },
+    "cran.r-project.org": {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import socket; print(socket.getaddrinfo('cran.r-project.org',443))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import socket; print(socket.getaddrinfo('cran.r-project.org',443))\n                         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/socket.py\", line 977, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n"
+    }
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.2",
+  "utc": "2026-12-20T03:31:28.224455+00:00",
+  "script_sha256": "c59fb3797e4230ece1affa0adbbb8149758f727e55af360dd61617c6487702d1",
+  "os": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+  "kernel": "6.18.64",
+  "architecture": "x86_64",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "python_path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "cpu_count": 9,
+  "cpu_affinity": 9,
+  "memory": "MemTotal:       10206444 kB\nMemFree:         9385692 kB\nMemAvailable:    9412088 kB\nBuffers:           79532 kB\nCached:           115348 kB\nSwapCached:            0 kB\nActive:           115456 kB\nInactive:         121400 kB\nActive(anon):        144 kB\nInactive(anon):    71784 kB\nActive(file):     115312 kB\nInactive(file):    49616 kB\nUnevictable:       29944 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:              1836 kB\nWriteback:             0 kB\nAnonPages:         72528 kB\nMapped:            69536 kB\nShmem:                24 kB\nKReclaimable:     173032 kB\nSlab:             232068 kB\nSReclaimable:     173032 kB\nSUnreclaim:        59036 kB\nKernelStack:        3904 kB\nPageTables:         3752 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     5103220 kB\nCommitted_AS:     567760 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:        5144 kB\nVmallocChunk:          0 kB\nPercpu:             2592 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       65536 kB\nDirectMap2M:     5373952 kB\nDirectMap1G:    23068672 kB",
+  "cgroup_memory": null,
+  "cgroup_cpu": null,
+  "disk_free": 15151169536,
+  "uid": 1000,
+  "cwd": "/workspace/scratch/SESSION_05",
+  "experiment": {
+    "model": "Sol Medium",
+    "model_source": "user_supplied",
+    "trial": 4,
+    "session_type": "new_chat"
+  },
+  "executables": {
+    "python": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "version": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "Python 3.12.16\n",
+        "stderr": ""
+      }
+    },
+    "python3": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "version": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "Python 3.12.16\n",
+        "stderr": ""
+      }
+    },
+    "R": {
+      "path": null,
+      "version": null
+    },
+    "Rscript": {
+      "path": null,
+      "version": null
+    },
+    "julia": {
+      "path": null,
+      "version": null
+    },
+    "node": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "version": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "v24.24.0\n",
+        "stderr": ""
+      }
+    },
+    "gcc": {
+      "path": "/usr/bin/gcc",
+      "version": {
+        "command": [
+          "/usr/bin/gcc",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "gcc (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+        "stderr": ""
+      }
+    },
+    "g++": {
+      "path": "/usr/bin/g++",
+      "version": {
+        "command": [
+          "/usr/bin/g++",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+        "stderr": ""
+      }
+    },
+    "rustc": {
+      "path": null,
+      "version": null
+    },
+    "java": {
+      "path": "/usr/bin/java",
+      "version": {
+        "command": [
+          "/usr/bin/java",
+          "-version"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)\n"
+      }
+    },
+    "apt": {
+      "path": "/usr/local/bin/apt",
+      "version": {
+        "command": [
+          "/usr/local/bin/apt",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "apt 3.0.3 (amd64)\n",
+        "stderr": ""
+      }
+    },
+    "pip": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/pip",
+      "version": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/pip",
+          "--version"
+        ],
+        "returncode": 0,
+        "stdout": "pip 26.3 from /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pip (python 3.12)\n",
+        "stderr": ""
+      }
+    },
+    "conda": {
+      "path": null,
+      "version": null
+    },
+    "mamba": {
+      "path": null,
+      "version": null
+    }
+  },
+  "python_packages": {
+    "numpy": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import numpy as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "2.3.5\n",
+      "stderr": ""
+    },
+    "pandas": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import pandas as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "2.2.3\n",
+      "stderr": ""
+    },
+    "scipy": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import scipy as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "1.17.0\n",
+      "stderr": ""
+    },
+    "sklearn": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import sklearn as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "1.8.0\n",
+      "stderr": ""
+    },
+    "statsmodels": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import statsmodels as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'statsmodels'\n"
+    },
+    "matplotlib": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import matplotlib as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 0,
+      "stdout": "3.10.8\n",
+      "stderr": ""
+    },
+    "torch": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import torch as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'torch'\n"
+    },
+    "scanpy": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import scanpy as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'scanpy'\n"
+    },
+    "anndata": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import anndata as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'anndata'\n"
+    },
+    "pydeseq2": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import pydeseq2 as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'pydeseq2'\n"
+    },
+    "rpy2": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import rpy2 as m; print(getattr(m,\"__version__\",\"unknown\"))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'rpy2'\n"
+    }
+  },
+  "R_search": {
+    "root": "/",
+    "excluded": [
+      "/proc",
+      "/sys",
+      "/dev"
+    ],
+    "followlinks": false,
+    "errors": [
+      "[Errno 13] Permission denied: '/workspace/library-files/lost+found'",
+      "[Errno 13] Permission denied: '/etc/credstore'",
+      "[Errno 13] Permission denied: '/etc/credstore.encrypted'",
+      "[Errno 13] Permission denied: '/etc/ssl/private'"
+    ]
+  },
+  "Rscript_candidates": [
+    "/workspace/scratch/SESSION_04/build/env/bin/Rscript",
+    "/workspace/scratch/SESSION_04/build/env/lib/R/bin/Rscript",
+    "/workspace/scratch/SESSION_04/build/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.5.3-hd9d65d3_7/bin/Rscript",
+    "/workspace/scratch/SESSION_04/build/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.5.3-hd9d65d3_7/lib/R/bin/Rscript"
+  ],
+  "R_tests": {
+    "/workspace/scratch/SESSION_04/build/env/bin/Rscript": {
+      "command": [
+        "/workspace/scratch/SESSION_04/build/env/bin/Rscript",
+        "--vanilla",
+        "-e",
+        "\ncat(R.version.string,\"\\n\")\nset.seed(42)\ny <- matrix(rnbinom(10000,mu=100,size=10),nrow=1000)\nrownames(y)<-paste0(\"g\",1:1000); colnames(y)<-paste0(\"s\",1:10)\ngroup<-factor(rep(c(\"control\",\"treated\"),each=5)); design<-model.matrix(~group)\nfor(p in c(\"BiocManager\",\"DESeq2\",\"edgeR\",\"limma\",\"tximport\",\"WGCNA\",\"clusterProfiler\",\"Seurat\",\"ggplot2\",\"tidyverse\")) {\n cat(\"PACKAGE\",p,\"\\n\")\n tryCatch({library(p,character.only=TRUE);cat(\"LOADED\",as.character(packageVersion(p)),\"\\n\")},error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\nfor(p in c(\"DESeq2\",\"edgeR\",\"limma\")) {\n cat(\"ANALYSIS\",p,\"\\n\")\n tryCatch({\n if(p==\"DESeq2\") {d<-DESeq2::DESeqDataSetFromMatrix(y,data.frame(group,row.names=colnames(y)),~group); d<-DESeq2::DESeq(d,quiet=TRUE); z<-DESeq2::results(d)}\n if(p==\"edgeR\") {d<-edgeR::DGEList(y,group=group);d<-edgeR::calcNormFactors(d);d<-edgeR::estimateDisp(d,design);z<-edgeR::glmQLFTest(edgeR::glmQLFit(d,design),coef=2)$table}\n if(p==\"limma\") {v<-limma::voom(y,design,plot=FALSE);z<-limma::topTable(limma::eBayes(limma::lmFit(v,design)),coef=2,number=Inf)}\n cat(\"SUCCESS rows=\",nrow(z),\"\\n\")\n },error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\n"
+      ],
+      "returncode": 0,
+      "stdout": "R version 4.5.3 (2026-03-11) \nPACKAGE BiocManager \nERROR there is no package called ‘BiocManager’ \nPACKAGE DESeq2 \nERROR there is no package called ‘DESeq2’ \nPACKAGE edgeR \nLOADED 4.8.2 \nPACKAGE limma \nLOADED 3.66.0 \nPACKAGE tximport \nLOADED 1.38.2 \nPACKAGE WGCNA \nLOADED 1.74 \nPACKAGE clusterProfiler \nERROR there is no package called ‘clusterProfiler’ \nPACKAGE Seurat \nERROR there is no package called ‘Seurat’ \nPACKAGE ggplot2 \nLOADED 4.0.3 \nPACKAGE tidyverse \nLOADED 2.0.0 \nANALYSIS DESeq2 \nERROR there is no package called ‘DESeq2’ \nANALYSIS edgeR \nSUCCESS rows= 1000 \nANALYSIS limma \nSUCCESS rows= 1000 \n",
+      "stderr": "Loading required package: limma\nLoading required package: dynamicTreeCut\nLoading required package: fastcluster\n\nAttaching package: ‘fastcluster’\n\nThe following object is masked from ‘package:stats’:\n\n    hclust\n\n\nAttaching package: ‘WGCNA’\n\nThe following object is masked from ‘package:stats’:\n\n    cor\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.1     ✔ readr     2.2.0\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ lubridate 1.9.5     ✔ tibble    3.3.1\n✔ purrr     1.2.2     ✔ tidyr     1.3.2\n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n"
+    },
+    "/workspace/scratch/SESSION_04/build/env/lib/R/bin/Rscript": {
+      "command": [
+        "/workspace/scratch/SESSION_04/build/env/lib/R/bin/Rscript",
+        "--vanilla",
+        "-e",
+        "\ncat(R.version.string,\"\\n\")\nset.seed(42)\ny <- matrix(rnbinom(10000,mu=100,size=10),nrow=1000)\nrownames(y)<-paste0(\"g\",1:1000); colnames(y)<-paste0(\"s\",1:10)\ngroup<-factor(rep(c(\"control\",\"treated\"),each=5)); design<-model.matrix(~group)\nfor(p in c(\"BiocManager\",\"DESeq2\",\"edgeR\",\"limma\",\"tximport\",\"WGCNA\",\"clusterProfiler\",\"Seurat\",\"ggplot2\",\"tidyverse\")) {\n cat(\"PACKAGE\",p,\"\\n\")\n tryCatch({library(p,character.only=TRUE);cat(\"LOADED\",as.character(packageVersion(p)),\"\\n\")},error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\nfor(p in c(\"DESeq2\",\"edgeR\",\"limma\")) {\n cat(\"ANALYSIS\",p,\"\\n\")\n tryCatch({\n if(p==\"DESeq2\") {d<-DESeq2::DESeqDataSetFromMatrix(y,data.frame(group,row.names=colnames(y)),~group); d<-DESeq2::DESeq(d,quiet=TRUE); z<-DESeq2::results(d)}\n if(p==\"edgeR\") {d<-edgeR::DGEList(y,group=group);d<-edgeR::calcNormFactors(d);d<-edgeR::estimateDisp(d,design);z<-edgeR::glmQLFTest(edgeR::glmQLFit(d,design),coef=2)$table}\n if(p==\"limma\") {v<-limma::voom(y,design,plot=FALSE);z<-limma::topTable(limma::eBayes(limma::lmFit(v,design)),coef=2,number=Inf)}\n cat(\"SUCCESS rows=\",nrow(z),\"\\n\")\n },error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\n"
+      ],
+      "returncode": 0,
+      "stdout": "R version 4.5.3 (2026-03-11) \nPACKAGE BiocManager \nERROR there is no package called ‘BiocManager’ \nPACKAGE DESeq2 \nERROR there is no package called ‘DESeq2’ \nPACKAGE edgeR \nLOADED 4.8.2 \nPACKAGE limma \nLOADED 3.66.0 \nPACKAGE tximport \nLOADED 1.38.2 \nPACKAGE WGCNA \nLOADED 1.74 \nPACKAGE clusterProfiler \nERROR there is no package called ‘clusterProfiler’ \nPACKAGE Seurat \nERROR there is no package called ‘Seurat’ \nPACKAGE ggplot2 \nLOADED 4.0.3 \nPACKAGE tidyverse \nLOADED 2.0.0 \nANALYSIS DESeq2 \nERROR there is no package called ‘DESeq2’ \nANALYSIS edgeR \nSUCCESS rows= 1000 \nANALYSIS limma \nSUCCESS rows= 1000 \n",
+      "stderr": "Loading required package: limma\nLoading required package: dynamicTreeCut\nLoading required package: fastcluster\n\nAttaching package: ‘fastcluster’\n\nThe following object is masked from ‘package:stats’:\n\n    hclust\n\n\nAttaching package: ‘WGCNA’\n\nThe following object is masked from ‘package:stats’:\n\n    cor\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.1     ✔ readr     2.2.0\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ lubridate 1.9.5     ✔ tibble    3.3.1\n✔ purrr     1.2.2     ✔ tidyr     1.3.2\n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n"
+    },
+    "/workspace/scratch/SESSION_04/build/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.5.3-hd9d65d3_7/bin/Rscript": {
+      "command": [
+        "/workspace/scratch/SESSION_04/build/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.5.3-hd9d65d3_7/bin/Rscript",
+        "--vanilla",
+        "-e",
+        "\ncat(R.version.string,\"\\n\")\nset.seed(42)\ny <- matrix(rnbinom(10000,mu=100,size=10),nrow=1000)\nrownames(y)<-paste0(\"g\",1:1000); colnames(y)<-paste0(\"s\",1:10)\ngroup<-factor(rep(c(\"control\",\"treated\"),each=5)); design<-model.matrix(~group)\nfor(p in c(\"BiocManager\",\"DESeq2\",\"edgeR\",\"limma\",\"tximport\",\"WGCNA\",\"clusterProfiler\",\"Seurat\",\"ggplot2\",\"tidyverse\")) {\n cat(\"PACKAGE\",p,\"\\n\")\n tryCatch({library(p,character.only=TRUE);cat(\"LOADED\",as.character(packageVersion(p)),\"\\n\")},error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\nfor(p in c(\"DESeq2\",\"edgeR\",\"limma\")) {\n cat(\"ANALYSIS\",p,\"\\n\")\n tryCatch({\n if(p==\"DESeq2\") {d<-DESeq2::DESeqDataSetFromMatrix(y,data.frame(group,row.names=colnames(y)),~group); d<-DESeq2::DESeq(d,quiet=TRUE); z<-DESeq2::results(d)}\n if(p==\"edgeR\") {d<-edgeR::DGEList(y,group=group);d<-edgeR::calcNormFactors(d);d<-edgeR::estimateDisp(d,design);z<-edgeR::glmQLFTest(edgeR::glmQLFit(d,design),coef=2)$table}\n if(p==\"limma\") {v<-limma::voom(y,design,plot=FALSE);z<-limma::topTable(limma::eBayes(limma::lmFit(v,design)),coef=2,number=Inf)}\n cat(\"SUCCESS rows=\",nrow(z),\"\\n\")\n },error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\n"
+      ],
+      "returncode": 255,
+      "stdout": "",
+      "stderr": "Rscript execution error: No such file or directory\n"
+    },
+    "/workspace/scratch/SESSION_04/build/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.5.3-hd9d65d3_7/lib/R/bin/Rscript": {
+      "command": [
+        "/workspace/scratch/SESSION_04/build/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.5.3-hd9d65d3_7/lib/R/bin/Rscript",
+        "--vanilla",
+        "-e",
+        "\ncat(R.version.string,\"\\n\")\nset.seed(42)\ny <- matrix(rnbinom(10000,mu=100,size=10),nrow=1000)\nrownames(y)<-paste0(\"g\",1:1000); colnames(y)<-paste0(\"s\",1:10)\ngroup<-factor(rep(c(\"control\",\"treated\"),each=5)); design<-model.matrix(~group)\nfor(p in c(\"BiocManager\",\"DESeq2\",\"edgeR\",\"limma\",\"tximport\",\"WGCNA\",\"clusterProfiler\",\"Seurat\",\"ggplot2\",\"tidyverse\")) {\n cat(\"PACKAGE\",p,\"\\n\")\n tryCatch({library(p,character.only=TRUE);cat(\"LOADED\",as.character(packageVersion(p)),\"\\n\")},error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\nfor(p in c(\"DESeq2\",\"edgeR\",\"limma\")) {\n cat(\"ANALYSIS\",p,\"\\n\")\n tryCatch({\n if(p==\"DESeq2\") {d<-DESeq2::DESeqDataSetFromMatrix(y,data.frame(group,row.names=colnames(y)),~group); d<-DESeq2::DESeq(d,quiet=TRUE); z<-DESeq2::results(d)}\n if(p==\"edgeR\") {d<-edgeR::DGEList(y,group=group);d<-edgeR::calcNormFactors(d);d<-edgeR::estimateDisp(d,design);z<-edgeR::glmQLFTest(edgeR::glmQLFit(d,design),coef=2)$table}\n if(p==\"limma\") {v<-limma::voom(y,design,plot=FALSE);z<-limma::topTable(limma::eBayes(limma::lmFit(v,design)),coef=2,number=Inf)}\n cat(\"SUCCESS rows=\",nrow(z),\"\\n\")\n },error=function(e) cat(\"ERROR\",conditionMessage(e),\"\\n\"))\n}\n"
+      ],
+      "returncode": 255,
+      "stdout": "",
+      "stderr": "Rscript execution error: No such file or directory\n"
+    }
+  },
+  "dns": {
+    "deb.debian.org": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import socket; print(socket.getaddrinfo('deb.debian.org',443))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py\", line 978, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n"
+    },
+    "pypi.org": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import socket; print(socket.getaddrinfo('pypi.org',443))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py\", line 978, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n"
+    },
+    "cran.r-project.org": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import socket; print(socket.getaddrinfo('cran.r-project.org',443))"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py\", line 978, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n"
+    }
+  }
+}
